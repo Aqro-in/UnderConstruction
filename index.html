@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#004AAD" />
+    <title>AQRO — Under Construction</title>
+    <meta
+      name="description"
+      content="AQRO is a creative and technology studio for brand creatives, AI video production, app development and web development. Our new website is currently under construction."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="AQRO" />
+    <meta property="og:title" content="AQRO — Under Construction" />
+    <meta
+      property="og:description"
+      content="AQRO is a creative and technology studio for brand creatives, AI video production, app development and web development. Our new website is currently under construction."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Sora:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="shell grain">
+      <!-- Animated AQRO cobalt silk backdrop + CSS gradient fallback -->
+      <div class="stage" aria-hidden="true">
+        <canvas id="silk-canvas"></canvas>
+        <div class="vignette-x"></div>
+        <div class="vignette-y"></div>
+      </div>
+
+      <div class="frame">
+        <header class="site-header">
+          <a href="#top" class="logo-link" aria-label="AQRO">
+            <img
+              src="./assets/aqro-logo-reverse.svg"
+              alt="AQRO"
+              width="888"
+              height="302"
+              class="brand-logo"
+            />
+          </a>
+          <div class="status-pill" role="status" aria-live="off">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Site in progress</span>
+          </div>
+        </header>
+
+        <main id="top" class="hero-grid">
+          <section class="hero-copy" aria-labelledby="hero-heading">
+            <p class="eyebrow">
+              <svg viewBox="0 0 100 94" class="mark" aria-hidden="true">
+                <path d="M0 0H100V94H51V52H0Z" fill="#ED1C24" />
+              </svg>
+              <span>Under construction</span>
+            </p>
+
+            <h1 id="hero-heading" class="hero-title">
+              <span class="hero-lead">Our new home is</span>
+              <span class="hero-accent">being engineered.</span>
+            </h1>
+
+            <p class="hero-body">
+              We're crafting the new AQRO website — a creative and technology studio bringing brand
+              creatives, AI video production, mobile apps and web engineering under one roof.
+            </p>
+
+            <div class="disciplines" aria-label="Core disciplines">
+              <div class="pill-row" role="group" aria-label="Explore AQRO disciplines">
+                <button
+                  type="button"
+                  class="discipline-pill is-active"
+                  aria-pressed="true"
+                  data-no="01"
+                  data-desc="Brand identity, ads, social and campaign design."
+                >
+                  Creatives
+                </button>
+                <button
+                  type="button"
+                  class="discipline-pill"
+                  aria-pressed="false"
+                  data-no="02"
+                  data-desc="AI commercials, brand films and product videos — directed by people."
+                >
+                  AI Video Production
+                </button>
+                <button
+                  type="button"
+                  class="discipline-pill"
+                  aria-pressed="false"
+                  data-no="03"
+                  data-desc="Mobile and product apps, UI/UX and integrations built to scale."
+                >
+                  App Development
+                </button>
+                <button
+                  type="button"
+                  class="discipline-pill"
+                  aria-pressed="false"
+                  data-no="04"
+                  data-desc="Websites, landing pages and web apps engineered to perform."
+                >
+                  Web Development
+                </button>
+              </div>
+
+              <div class="discipline-readout" aria-live="polite">
+                <span class="readout-no" id="readout-no">01</span>
+                <span class="readout-sep" aria-hidden="true">/</span>
+                <p class="readout-text" id="readout-text">
+                  Brand identity, ads, social and campaign design.
+                </p>
+              </div>
+            </div>
+
+            <!--
+              Optional Contact & Social Links
+              Uncomment and replace with verified AQRO contact details when ready:
+              <div class="contact-links">
+                <a class="cta-link" href="mailto:hello@aqro.in">
+                  <span>hello@aqro.in</span>
+                  <span aria-hidden="true">→</span>
+                </a>
+                <a class="social-link" href="https://instagram.com/..." target="_blank" rel="noopener noreferrer">
+                  Instagram ↗
+                </a>
+              </div>
+            -->
+          </section>
+
+          <aside class="hero-visual" aria-label="AQRO architectural emblem">
+            <div class="composition-wrap">
+              <div class="composition" id="composition" aria-hidden="true">
+                <!-- Layer 1: 6x6 dotted blueprint grid -->
+                <div class="comp-layer comp-in-grid" data-depth="4">
+                  <svg viewBox="0 0 500 500" class="comp-svg">
+                    <g fill="rgba(255, 255, 255, 0.26)">
+                      <circle cx="40" cy="40" r="2.2" />
+                      <circle cx="124" cy="40" r="2.2" />
+                      <circle cx="208" cy="40" r="2.2" />
+                      <circle cx="292" cy="40" r="2.2" />
+                      <circle cx="376" cy="40" r="2.2" />
+                      <circle cx="460" cy="40" r="2.2" />
+
+                      <circle cx="40" cy="124" r="2.2" />
+                      <circle cx="124" cy="124" r="2.2" />
+                      <circle cx="208" cy="124" r="2.2" />
+                      <circle cx="292" cy="124" r="2.2" />
+                      <circle cx="376" cy="124" r="2.2" />
+                      <circle cx="460" cy="124" r="2.2" />
+
+                      <circle cx="40" cy="208" r="2.2" />
+                      <circle cx="124" cy="208" r="2.2" />
+                      <circle cx="208" cy="208" r="2.2" />
+                      <circle cx="292" cy="208" r="2.2" />
+                      <circle cx="376" cy="208" r="2.2" />
+                      <circle cx="460" cy="208" r="2.2" />
+
+                      <circle cx="40" cy="292" r="2.2" />
+                      <circle cx="124" cy="292" r="2.2" />
+                      <circle cx="208" cy="292" r="2.2" />
+                      <circle cx="292" cy="292" r="2.2" />
+                      <circle cx="376" cy="292" r="2.2" />
+                      <circle cx="460" cy="292" r="2.2" />
+
+                      <circle cx="40" cy="376" r="2.2" />
+                      <circle cx="124" cy="376" r="2.2" />
+                      <circle cx="208" cy="376" r="2.2" />
+                      <circle cx="292" cy="376" r="2.2" />
+                      <circle cx="376" cy="376" r="2.2" />
+                      <circle cx="460" cy="376" r="2.2" />
+
+                      <circle cx="40" cy="460" r="2.2" />
+                      <circle cx="124" cy="460" r="2.2" />
+                      <circle cx="208" cy="460" r="2.2" />
+                      <circle cx="292" cy="460" r="2.2" />
+                      <circle cx="376" cy="460" r="2.2" />
+                      <circle cx="460" cy="460" r="2.2" />
+                    </g>
+                  </svg>
+                </div>
+
+                <!-- Layer 2: Slow orbit with red satellite -->
+                <div class="comp-layer comp-in-orbit" data-depth="8">
+                  <svg viewBox="0 0 500 500" class="comp-svg orbit-spin">
+                    <circle
+                      cx="215"
+                      cy="265"
+                      r="190"
+                      fill="none"
+                      stroke="rgba(255, 255, 255, 0.28)"
+                      stroke-width="1.5"
+                      stroke-dasharray="2 10"
+                      stroke-linecap="round"
+                    />
+                    <circle cx="215" cy="75" r="7" fill="#ED1C24" />
+                  </svg>
+                </div>
+
+                <!-- Layer 3: Ring of the "o" -->
+                <div class="comp-layer comp-in-ring" data-depth="18">
+                  <svg viewBox="0 0 500 500" class="comp-svg">
+                    <circle
+                      cx="215"
+                      cy="265"
+                      r="112"
+                      fill="none"
+                      stroke="#FFFFFF"
+                      stroke-width="58"
+                    />
+                  </svg>
+                </div>
+
+                <!-- Layer 4: Stem of the "q" -->
+                <div class="comp-layer comp-in-stem" data-depth="28">
+                  <svg viewBox="0 0 500 500" class="comp-svg">
+                    <rect x="352" y="153" width="58" height="300" fill="#FFFFFF" />
+                  </svg>
+                </div>
+
+                <!-- Layer 5: Shoulder of the "r" -->
+                <div class="comp-layer comp-in-shoulder" data-depth="12">
+                  <svg viewBox="0 0 500 500" class="comp-svg">
+                    <path
+                      d="M70 120 A120 120 0 0 1 190 0"
+                      fill="none"
+                      stroke="rgba(255, 255, 255, 0.28)"
+                      stroke-width="26"
+                      stroke-linecap="butt"
+                      transform="translate(20 40)"
+                    />
+                  </svg>
+                </div>
+
+                <!-- Layer 6: Red corner mark -->
+                <div class="comp-layer comp-in-mark" data-depth="40">
+                  <svg viewBox="0 0 500 500" class="comp-svg">
+                    <path d="M300 55H410V158H356V112H300Z" fill="#ED1C24" />
+                  </svg>
+                </div>
+              </div>
+
+              <p class="comp-caption">
+                <svg viewBox="0 0 100 94" class="mark" aria-hidden="true">
+                  <path d="M0 0H100V94H51V52H0Z" fill="#ED1C24" />
+                </svg>
+                <span>Creative, but engineered.</span>
+              </p>
+            </div>
+          </aside>
+        </main>
+
+        <footer class="site-footer">
+          <p>© <span id="year">2026</span> AQRO. All rights reserved.</p>
+          <p class="footer-tagline">
+            <svg viewBox="0 0 100 94" class="mark mark-sm" aria-hidden="true">
+              <path d="M0 0H100V94H51V52H0Z" fill="#ED1C24" />
+            </svg>
+            <span>Ideas, extraordinarily executed.</span>
+          </p>
+        </footer>
+      </div>
+    </div>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
